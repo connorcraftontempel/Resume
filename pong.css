@@ -1,0 +1,39 @@
+.game-board {
+    width: 800px;
+    height: 400px;
+    background-color: black;
+    position: relative;
+    margin: 0 auto;
+}
+
+.paddle {
+    width: 10px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+}
+
+.paddle.left {
+    left: 10px;
+}
+
+.paddle.right {
+    right: 10px;
+}
+
+.ball {
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.scoreboard {
+    color: white;
+    font-size: 24px;
+    text-align: center;
+    position: absolute;
+    top: 10px;
+    width: 100%;
+}
